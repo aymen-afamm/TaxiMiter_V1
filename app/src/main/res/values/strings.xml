@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Taxi Meter</string>
+
+    <!-- Main Screen -->
+    <string name="distance_label">Distance</string>
+    <string name="time_label">Time</string>
+    <string name="fare_label">Total Fare</string>
+    <string name="start_ride">Start Ride</string>
+    <string name="stop_ride">Stop Ride</string>
+    <string name="view_profile">View Profile</string>
+
+    <!-- Units -->
+    <string name="km_unit">km</string>
+    <string name="min_unit">min</string>
+    <string name="dh_unit">DH</string>
+
+    <!-- Profile -->
+    <string name="driver_profile">Driver Profile</string>
+    <string name="name">Name</string>
+    <string name="surname">Surname</string>
+    <string name="age">Age</string>
+    <string name="license_type">License Type</string>
+    <string name="show_qr_code">Show QR Code</string>
+
+    <!-- Notifications -->
+    <string name="ride_completed">Ride Completed</string>
+    <string name="ride_summary">Distance: %1$s km | Time: %2$s min | Fare: %3$s DH</string>
+    <string name="channel_name">Taxi Meter Notifications</string>
+    <string name="channel_description">Notifications for ride completion</string>
+
+    <!-- Permissions -->
+    <string name="location_permission_rationale">Location permission is required to track the ride</string>
+    <string name="permission_denied">Permission denied. Cannot start ride.</string>
+
+    <!-- Errors -->
+    <string name="error_maps">Error loading map</string>
+    <string name="error_location">Unable to get location</string>
+</resources>
