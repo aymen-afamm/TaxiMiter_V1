@@ -20,7 +20,7 @@
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="${MAPS_API_KEY}" />
+            android:value="AIzaSyDyNCW11CVrYSR3Jf8jS66lIoamV1f2Rfk" />
 
         <activity
             android:name="com.example.taximeterapp.MainActivity"
